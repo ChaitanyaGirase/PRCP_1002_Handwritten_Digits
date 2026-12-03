@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.env/
+
+# Dataset
+data/
+
+# Model files
+models/*.pkl
+models/*.h5
+models/*.keras
+
+# System files
+.DS_Store
+Thumbs.db
